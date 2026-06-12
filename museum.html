@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daftar Museum MuseumJkt</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="navbar-brand">
+        <div class="brand-icon">🏛️</div>
+        <div>
+          <span class="brand-text">MuseumJkt</span>
+          <span class="brand-sub">Wisata Edukasi</span>
+        </div>
+      </a>
+      <button class="navbar-toggle" id="navbarToggle" aria-label="Toggle menu">☰</button>
+      <ul class="navbar-nav" id="navbarNav">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="museum.html">Museum</a></li>
+        <li><a href="review.html">Review</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+
+  <!-- PAGE HEADER -->
+  <div class="museums-page-header">
+    <div class="container">
+      <h1>Daftar Museum Jabodetabek</h1>
+      <p>Temukan museum terbaik di Jakarta, Bogor, Depok, Tangerang & Bekasi</p>
+    </div>
+  </div>
+
+
+  <!-- FILTER BAR (sticky di bawah navbar) -->
+  <div class="museums-filter-bar">
+    <div class="container">
+      <button class="filter-btn active" data-filter="all">Semua</button>
+      <button class="filter-btn" data-filter="sejarah">Sejarah</button>
+      <button class="filter-btn" data-filter="seni">Seni</button>
+      <button class="filter-btn" data-filter="ekonomi">Ekonomi</button>
+      <button class="filter-btn" data-filter="militer">Militer</button>
+      <button class="filter-btn" data-filter="alam">Alam & Budaya</button>
+
+      <!-- Search -->
+      <div class="museums-search">
+        <span class="search-icon">🔍</span>
+        <input type="text" id="museumSearch" placeholder="Cari museum...">
+      </div>
+    </div>
+  </div>
+
+
+  <!-- MUSEUM GRID -->
+  <div class="museums-page">
+    <div class="container">
+      <div class="museums-grid">
+
+        <div class="museum-card reveal" data-category="sejarah">
+          <div class="museum-card-img-wrap">
+            <img class="museum-card-img" src="images/MuseumNasional2.jpg" alt="Museum Nasional Indonesia">
+            <span class="museum-card-category">Sejarah & Budaya</span>
+            <div class="museum-card-fav" data-fav="false"></div>
+          </div>
+          <div class="museum-card-body">
+            <div class="museum-card-location">Jl. Merdeka Barat 12, Jakarta Pusat</div>
+            <h3 class="museum-card-name">Museum Nasional Indonesia</h3>
+            <div class="museum-card-meta">
+              <div class="museum-card-rating">
+                <span class="stars">⭐⭐⭐⭐⭐</span>
+                <span>4.9</span>
+                <span class="review-count">(2.4K)</span>
+              </div>
+              <span class="museum-card-price">Rp 10.000</span>
+            </div>
+            <p class="museum-card-desc">Museum terbesar di Indonesia dengan koleksi lebih dari 140.000 artefak bersejarah dari seluruh nusantara, termasuk koleksi emas dan keramik langka.</p>
+            <div class="museum-card-actions">
+              <button class="btn btn-primary" data-goto-review="museum1">Lihat Detail</button>
+              <a href="review.html?museum=museum1" class="btn btn-outline">Review</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="museum-card reveal reveal-delay-1" data-category="ekonomi">
+          <div class="museum-card-img-wrap">
+            <img class="museum-card-img" src="images/MuseumBankIndonesia.jpg" alt="Museum Bank Indonesia">
+            <span class="museum-card-category">Ekonomi</span>
+            <div class="museum-card-fav" data-fav="false"></div>
+          </div>
+          <div class="museum-card-body">
+            <div class="museum-card-location">Jl. Pintu Besar Utara 3, Jakarta Barat</div>
+            <h3 class="museum-card-name">Museum Bank Indonesia</h3>
+            <div class="museum-card-meta">
+              <div class="museum-card-rating">
+                <span class="stars">⭐⭐⭐⭐⭐</span>
+                <span>4.7</span>
+                <span class="review-count">(987)</span>
+              </div>
+              <span class="museum-card-price">Gratis</span>
+            </div>
+            <p class="museum-card-desc">Menelusuri sejarah perjalanan bank sentral Indonesia dan koleksi uang dari zaman VOC hingga era modern, di gedung bersejarah bergaya neo-Renaisans.</p>
+            <div class="museum-card-actions">
+              <button class="btn btn-primary" data-goto-review="museum2">Lihat Detail</button>
+              <a href="review.html?museum=museum2" class="btn btn-outline">Review</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="museum-card reveal reveal-delay-2" data-category="sejarah">
+          <div class="museum-card-img-wrap">
+            <img class="museum-card-img" src="images/MuseumSejarahJakarta.webp" alt="Museum Sejarah Jakarta">
+            <span class="museum-card-category">Sejarah</span>
+            <div class="museum-card-fav" data-fav="false"></div>
+          </div>
+          <div class="museum-card-body">
+            <div class="museum-card-location">Jl. Taman Fatahillah 1, Kota Tua Jakarta</div>
+            <h3 class="museum-card-name">Museum Sejarah Jakarta</h3>
+            <div class="museum-card-meta">
+              <div class="museum-card-rating">
+                <span class="stars">⭐⭐⭐⭐⭐</span>
+                <span>4.6</span>
+                <span class="review-count">(1.2K)</span>
+              </div>
+              <span class="museum-card-price">Rp 5.000</span>
+            </div>
+            <p class="museum-card-desc">Gedung bersejarah Balai Kota Batavia yang menyimpan kisah Jakarta dari zaman kolonial. Terletak di jantung Kawasan Kota Tua yang ikonik.</p>
+            <div class="museum-card-actions">
+              <button class="btn btn-primary" data-goto-review="museum3">Lihat Detail</button>
+              <a href="review.html?museum=museum3" class="btn btn-outline">Review</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="museum-card reveal" data-category="seni">
+          <div class="museum-card-img-wrap">
+            <img class="museum-card-img" src="images/MuseumMacan2.jpg" alt="Museum MACAN">
+            <span class="museum-card-category">Seni Modern</span>
+            <div class="museum-card-fav" data-fav="false"></div>
+          </div>
+          <div class="museum-card-body">
+            <div class="museum-card-location">AKR Tower, Kebon Jeruk, Jakarta Barat</div>
+            <h3 class="museum-card-name">Museum MACAN</h3>
+            <div class="museum-card-meta">
+              <div class="museum-card-rating">
+                <span class="stars">⭐⭐⭐⭐⭐</span>
+                <span>4.8</span>
+                <span class="review-count">(1.8K)</span>
+              </div>
+              <span class="museum-card-price">Rp 80.000</span>
+            </div>
+            <p class="museum-card-desc">Museum seni modern dan kontemporer pertama di Indonesia dengan koleksi lebih dari 800 karya seni kelas dunia dari seniman lokal dan internasional.</p>
+            <div class="museum-card-actions">
+              <button class="btn btn-primary" data-goto-review="museum4">Lihat Detail</button>
+              <a href="review.html?museum=museum4" class="btn btn-outline">Review</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="museum-card reveal reveal-delay-1" data-category="alam">
+          <div class="museum-card-img-wrap">
+            <img class="museum-card-img" src="images/MuseumLayangLayang.png" alt="Museum Layang-Layang Indonesia">
+            <span class="museum-card-category">🌿 Budaya & Tradisi</span>
+            <div class="museum-card-fav" data-fav="false"></div>
+          </div>
+          <div class="museum-card-body">
+            <div class="museum-card-location">Jl. H. Kamang 38, Pondok Labu, Jaksel</div>
+            <h3 class="museum-card-name">Museum Layang-Layang Indonesia</h3>
+            <div class="museum-card-meta">
+              <div class="museum-card-rating">
+                <span class="stars">⭐⭐⭐⭐</span>
+                <span>4.4</span>
+                <span class="review-count">(456)</span>
+              </div>
+              <span class="museum-card-price">Rp 15.000</span>
+            </div>
+            <p class="museum-card-desc">Museum unik yang memajang koleksi layang-layang dari berbagai penjuru dunia, melestarikan tradisi permainan rakyat Indonesia yang kaya makna budaya.</p>
+            <div class="museum-card-actions">
+              <button class="btn btn-primary" data-goto-review="museum5">Lihat Detail</button>
+              <a href="review.html?museum=museum5" class="btn btn-outline">Review</a>
+            </div>
+          </div>
+        </div>
+
+
+        <div class="museum-card reveal reveal-delay-2" data-category="militer">
+          <div class="museum-card-img-wrap">
+            <img class="museum-card-img" src="images/MuseumSatriaMandala.jpg" alt="Museum Satria Mandala">
+            <span class="museum-card-category">Militer</span>
+            <div class="museum-card-fav" data-fav="false"></div>
+          </div>
+          <div class="museum-card-body">
+            <div class="museum-card-location">Jl. Gatot Subroto 14, Jakarta Selatan</div>
+            <h3 class="museum-card-name">Museum Satria Mandala</h3>
+            <div class="museum-card-meta">
+              <div class="museum-card-rating">
+                <span class="stars">⭐⭐⭐⭐</span>
+                <span>4.5</span>
+                <span class="review-count">(723)</span>
+              </div>
+              <span class="museum-card-price">Rp 10.000</span>
+            </div>
+            <p class="museum-card-desc">Museum militer TNI yang menyimpan koleksi senjata, kendaraan tempur, dan diorama pertempuran bersejarah perjuangan kemerdekaan Indonesia.</p>
+            <div class="museum-card-actions">
+              <button class="btn btn-primary" data-goto-review="museum6">Lihat Detail</button>
+              <a href="review.html?museum=museum6" class="btn btn-outline">Review</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-brand">
+        <div class="brand-name">🏛️ MuseumJkt</div>
+        <p>Portal wisata edukasi museum di wilayah Jabodetabek. Dibuat untuk tugas mata kuliah Web Dasar.</p>
+      </div>
+      <div>
+        <div class="footer-title">Halaman</div>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="museum.html">Daftar Museum</a></li>
+          <li><a href="review.html">Review</a></li>
+          <li><a href="contact.html">Kontak</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-title">Kategori</div>
+        <ul class="footer-links">
+          <li><a href="#">Sejarah</a></li>
+          <li><a href="#">Seni</a></li>
+          <li><a href="#">Militer</a></li>
+          <li><a href="#">Alam & Budaya</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-title">Informasi</div>
+        <ul class="footer-links">
+          <li><a href="contact.html">Hubungi Kami</a></li>
+          <li><a href="#">Tentang Website</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container">
+      <div class="footer-bottom">
+        <span>© 2025 MuseumJkt · Tugas Web Dasar</span>
+        <span>Dibuat dengan ❤️ untuk edukasi</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

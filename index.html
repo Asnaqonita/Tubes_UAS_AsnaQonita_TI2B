@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Museum Jabodetabek – Wisata Edukasi</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar  -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="navbar-brand">
+        <div class="brand-icon">🏛️</div>
+        <div>
+          <span class="brand-text">MuseumJkt</span>
+          <span class="brand-sub">Wisata Edukasi</span>
+        </div>
+      </a>
+
+      <button class="navbar-toggle" id="navbarToggle" aria-label="Toggle menu" aria-expanded="false">
+        ☰
+      </button>
+
+      <ul class="navbar-nav" id="navbarNav">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="museum.html">Museum</a></li>
+        <li><a href="review.html">Review</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+
+    <!-- Hero Section  -->
+  <section class="hero">
+    <div class="container">
+
+      <div class="hero-content">
+        <div class="hero-badge">
+          Wisata Edukasi Jabodetabek
+        </div>
+
+        <h1 class="hero-title">
+          Jelajahi Museum<br>
+          <span class="highlight">Terbaik di Jabodetabek</span>
+        </h1>
+
+        <p class="hero-desc">
+          Temukan pengalaman belajar yang menyenangkan melalui ratusan koleksi
+          sejarah, seni, dan budaya di museum-museum terbaik wilayah Jakarta
+          dan sekitarnya.
+        </p>
+
+        <div class="hero-actions">
+          <a href="museum.html" class="btn btn-primary">
+            Jelajahi Museum
+          </a>
+          <a href="review.html" class="btn btn-outline" style="color:#F5E6D3;border-color:#F5E6D3;">
+            Lihat Review
+          </a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat-item">
+            <div class="stat-number">6+</div>
+            <div class="stat-label">Museum</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number">4.7</div>
+            <div class="stat-label">Rating</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number">1K+</div>
+            <div class="stat-label">Pengunjung</div>
+          </div>
+        </div>
+      </div>
+
+        <!-- Foto Utama – Museum Nasional  -->
+      <div class="hero-image">
+        <div class="hero-image-frame">
+          <img
+            src="images/MuseumNasional2.jpg"
+            alt="Museum Nasional Indonesia"
+            loading="eager"
+          >
+        </div>
+        
+        <div class="hero-image-badge">
+          <div class="badge-icon">🏛️</div>
+          <div>
+            <span class="badge-text">Museum Nasional</span>
+            <span class="badge-sub">⭐ 4.9 · Jakarta Pusat</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+        <!-- Fitur Strip  -->
+  <section class="features-strip">
+    <div class="container">
+
+      <div class="feature-item reveal">
+        <div class="feature-icon">📍</div>
+        <div class="feature-title">Lokasi Lengkap</div>
+        <p class="feature-desc">Informasi lokasi dan akses transportasi umum tiap museum.</p>
+      </div>
+
+      <div class="feature-item reveal reveal-delay-1">
+        <div class="feature-icon">⭐</div>
+        <div class="feature-title">Rating & Review</div>
+        <p class="feature-desc">Rating jujur dari pengunjung nyata yang sudah berkunjung.</p>
+      </div>
+
+      <div class="feature-item reveal reveal-delay-2">
+        <div class="feature-icon">🎫</div>
+        <div class="feature-title">Info Tiket</div>
+        <p class="feature-desc">Harga tiket masuk terbaru dan jam operasional museum.</p>
+      </div>
+
+      <div class="feature-item reveal reveal-delay-3">
+        <div class="feature-icon">🏛️</div>
+        <div class="feature-title">Fasilitas Lengkap</div>
+        <p class="feature-desc">Detail fasilitas yang tersedia agar kunjungan makin nyaman.</p>
+      </div>
+
+    </div>
+  </section>
+
+
+        <!-- Preview – Museum Unggulan  -->
+  <section class="featured-museums">
+    <div class="container">
+
+      <div class="section-header reveal">
+        <div class="section-eyebrow">Pilihan</div>
+        <h2 class="section-title">Museum Unggulan</h2>
+        <p class="section-desc">Mulai perjalanan edukasimu dari museum-museum terpopuler di Jabodetabek.</p>
+      </div>
+
+      <div class="featured-grid">
+
+        <!-- Card 1 – Museum Nasional  -->
+        <div class="museum-card featured-main reveal" data-category="sejarah">
+          <div class="museum-card-img-wrap">
+            <img class="museum-card-img" src="images/MuseumNasional2.jpg" alt="Museum Nasional Indonesia">
+            <span class="museum-card-category">Sejarah & Budaya</span>
+            <div class="museum-card-fav" data-fav="false"></div>
+          </div>
+          <div class="museum-card-body">
+            <div class="museum-card-location">Jl. Merdeka Barat 12, Jakarta Pusat</div>
+            <h3 class="museum-card-name">Museum Nasional Indonesia</h3>
+            <div class="museum-card-meta">
+              <div class="museum-card-rating">
+                <span class="stars">⭐⭐⭐⭐⭐</span>
+                <span>4.9</span>
+                <span class="review-count">(2.4K ulasan)</span>
+              </div>
+              <span class="museum-card-price">Rp 10.000</span>
+            </div>
+            <p class="museum-card-desc">Museum terbesar di Indonesia dengan koleksi lebih dari 140.000 artefak bersejarah dari seluruh nusantara. Rumah bagi koleksi emas, keramik, dan prasasti langka.</p>
+            <div class="museum-card-actions">
+              <button class="btn btn-primary" data-goto-review="museum1">Lihat Detail</button>
+              <a href="review.html?museum=museum1" class="btn btn-outline">Review</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2 – Museum MACAN  -->
+        <div class="museum-card reveal reveal-delay-1" data-category="seni">
+          <div class="museum-card-img-wrap">
+            <img class="museum-card-img" src="images/MuseumMacan2.jpg" alt="Museum MACAN">
+            <span class="museum-card-category">Seni Modern</span>
+            <div class="museum-card-fav" data-fav="false"></div>
+          </div>
+          <div class="museum-card-body">
+            <div class="museum-card-location">AKR Tower, Kebon Jeruk, Jakarta Barat</div>
+            <h3 class="museum-card-name">Museum MACAN</h3>
+            <div class="museum-card-meta">
+              <div class="museum-card-rating">
+                <span class="stars">⭐⭐⭐⭐⭐</span>
+                <span>4.8</span>
+                <span class="review-count">(1.8K ulasan)</span>
+              </div>
+              <span class="museum-card-price">Rp 80.000</span>
+            </div>
+            <p class="museum-card-desc">Museum of Modern and Contemporary Art in Nusantara atau sering disingkat dengan Museum MACAN. Tempat wisata Jakarta bertemakan seni kontemporer yang memiliki berbagai koleksi dari dalam dan luar Negeri. Dengan harga tiket masuk Museum MACAN yang relatif terjangkau, galery MACAN bisa menjadi sarana edukasi & rekreasi. Ratusan karya seni kontemporer bisa disaksikan di Museum MACAN.</p>
+            <div class="museum-card-actions">
+              <button class="btn btn-primary" data-goto-review="museum4">Lihat Detail</button>
+              <a href="review.html?museum=museum4" class="btn btn-outline">Review</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3 – Museum Bank Indonesia  -->
+        <div class="museum-card reveal reveal-delay-2" data-category="ekonomi">
+          <div class="museum-card-img-wrap">
+            <img class="museum-card-img" src="images/MuseumBankIndonesia.jpg" alt="Museum Bank Indonesia">
+            <span class="museum-card-category">Ekonomi</span>
+            <div class="museum-card-fav" data-fav="false"></div>
+          </div>
+          <div class="museum-card-body">
+            <div class="museum-card-location">Jl. Pintu Besar Utara 3, Jakarta Barat</div>
+            <h3 class="museum-card-name">Museum Bank Indonesia</h3>
+            <div class="museum-card-meta">
+              <div class="museum-card-rating">
+                <span class="stars">⭐⭐⭐⭐⭐</span>
+                <span>4.7</span>
+                <span class="review-count">(987 ulasan)</span>
+              </div>
+              <span class="museum-card-price">Gratis</span>
+            </div>
+            <p class="museum-card-desc">Belajar sejarah uang dan perbankan Indonesia di gedung bersejarah bergaya neo-Renaisans yang megah.</p>
+            <div class="museum-card-actions">
+              <button class="btn btn-primary" data-goto-review="museum2">Lihat Detail</button>
+              <a href="review.html?museum=museum2" class="btn btn-outline">Review</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div style="text-align:center; margin-top: 10px;" class="reveal">
+        <a href="museum.html" class="btn btn-primary" style="font-size:1rem; padding:14px 36px;">
+        Lihat Semua Museum
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+        <!-- Footer  -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-brand">
+        <div class="brand-name">🏛️ MuseumJkt</div>
+        <p>Portal wisata edukasi museum di wilayah Jabodetabek. Dibuat untuk tugas mata kuliah Web Dasar.</p>
+      </div>
+
+      <div>
+        <div class="footer-title">Halaman</div>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="museum.html">Daftar Museum</a></li>
+          <li><a href="review.html">Review</a></li>
+          <li><a href="contact.html">Kontak</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <div class="footer-title">Museum</div>
+        <ul class="footer-links">
+          <li><a href="review.html?museum=museum1">Museum Nasional</a></li>
+          <li><a href="review.html?museum=museum2">Museum Bank Indonesia</a></li>
+          <li><a href="review.html?museum=museum3">Museum Sejarah Jakarta</a></li>
+          <li><a href="review.html?museum=museum4">Museum MACAN</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <div class="footer-title">Informasi</div>
+        <ul class="footer-links">
+          <li><a href="contact.html">Hubungi Kami</a></li>
+          <li><a href="about.html">Tentang Website</a></li>
+          <li><a href="#">Kebijakan Privasi</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container">
+      <div class="footer-bottom">
+        <span>© 2025 MuseumJkt · Tugas Web Dasar</span>
+        <span>Dibuat dengan ❤️ untuk edukasi</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="Main.js"></script>
+</body>
+</html>

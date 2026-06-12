@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kontak – MuseumJkt</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="navbar-brand">
+        <div class="brand-icon">🏛️</div>
+        <div>
+          <span class="brand-text">MuseumJkt</span>
+          <span class="brand-sub">Wisata Edukasi</span>
+        </div>
+      </a>
+      <button class="navbar-toggle" id="navbarToggle" aria-label="Toggle menu">☰</button>
+      <ul class="navbar-nav" id="navbarNav">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="museum.html">Museum</a></li>
+        <li><a href="review.html">Review</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+
+  <div class="contact-page">
+
+    <!-- Header -->
+    <div class="contact-header">
+      <div class="container">
+        <h1>Hubungi Kami</h1>
+        <p>Ada pertanyaan tentang museum atau website ini? Kami siap membantu kamu!</p>
+      </div>
+    </div>
+    <div class="contact-body">
+      <div class="container">
+
+        <!-- Info Kontak -->
+        <div class="contact-info">
+          <h2 class="contact-info-title">Informasi Kontak</h2>
+          <p class="contact-info-desc">
+            Kami adalah tim mahasiswa yang sedang mengembangkan portal wisata edukasi museum Jabodetabek sebagai proyek tugas mata kuliah Web Dasar.
+          </p>
+
+          <div class="contact-info-items">
+            <div class="contact-info-item">
+              <div>
+                <div class="ci-label">Email</div>
+                <div class="ci-value">museumjkt@webdasar.ac.id</div>
+              </div>
+            </div>
+
+            <div class="contact-info-item">
+              <div>
+                <div class="ci-label">Nomor Telepon</div>
+                <div class="ci-value">+62 812-3456-7890</div>
+              </div>
+            </div>
+
+            <div class="contact-info-item">
+              <div>
+                <div class="ci-label">Alamat</div>
+                <div class="ci-value">Kampus Web Dasar, Jl. Pendidikan No.1<br>Jakarta Pusat, DKI Jakarta 10110</div>
+              </div>
+            </div>
+
+            <div class="contact-info-item">
+              <div>
+                <div class="ci-label">Jam Respons</div>
+                <div class="ci-value">Senin – Jumat: 08.00 – 17.00 WIB</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+
+        <!-- Form Kontak -->
+        <div class="contact-form-card reveal">
+          <h3 class="contact-form-title">Kirim Pesan</h3>
+          <p class="contact-form-sub">Isi form di bawah ini dan kami akan merespons dalam 1×24 jam.</p>
+          <form id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" for="nama">Nama Lengkap *</label>
+                <input
+                  class="form-control"
+                  type="text"
+                  id="nama"
+                  name="nama"
+                  placeholder="Masukkan nama lengkap"
+                  required
+                >
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="email">Email *</label>
+                <input
+                  class="form-control"
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="contoh@email.com"
+                  required
+                >
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="subjek">Subjek *</label>
+              <input
+                class="form-control"
+                type="text"
+                id="subjek"
+                name="subjek"
+                placeholder="Subjek pesan kamu"
+                required
+              >
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="pesan">Pesan *</label>
+              <textarea
+                class="form-control"
+                id="pesan"
+                name="pesan"
+                placeholder="Tulis pesanmu di sini..."
+                required
+              ></textarea>
+            </div>
+
+            <div class="form-submit-area">
+              <button type="submit" class="btn btn-primary btn-submit">
+                Kirim Pesan
+              </button>
+            </div>
+
+          </form>
+        </div>
+
+      </div>
+    </div>
+
+
+    <!-- FAQ Section -->
+    <div style="background: var(--white); padding: 60px 0;">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-eyebrow">FAQ</div>
+          <h2 class="section-title">Pertanyaan Umum</h2>
+        </div>
+
+        <div style="max-width: 700px; margin: 0 auto;" class="reveal">
+
+          <details style="border: 1.5px solid var(--cream-dark); border-radius: var(--radius-sm); margin-bottom: 12px; overflow: hidden;">
+            <summary style="padding: 18px 20px; cursor: pointer; font-weight: 600; color: var(--brown-dark); list-style: none; display: flex; justify-content: space-between; align-items: center;">
+              Apakah informasi jam buka sudah terbaru?
+              <span>▼</span>
+            </summary>
+            <div style="padding: 0 20px 18px; color: var(--text-light); font-size: 0.9rem; line-height: 1.7;">
+              Kami berusaha selalu memperbarui informasi jam buka dan harga tiket. Namun kami menyarankan untuk selalu mengkonfirmasi langsung ke museum yang bersangkutan sebelum berkunjung karena bisa berubah sewaktu-waktu.
+            </div>
+          </details>
+
+          <details style="border: 1.5px solid var(--cream-dark); border-radius: var(--radius-sm); margin-bottom: 12px; overflow: hidden;">
+            <summary style="padding: 18px 20px; cursor: pointer; font-weight: 600; color: var(--brown-dark); list-style: none; display: flex; justify-content: space-between; align-items: center;">
+              Bagaimana cara menambahkan museum baru?
+              <span>▼</span>
+            </summary>
+            <div style="padding: 0 20px 18px; color: var(--text-light); font-size: 0.9rem; line-height: 1.7;">
+              Kamu bisa mengirimkan saran museum melalui form kontak di atas. Sertakan nama museum, lokasi, dan informasi lengkap lainnya. Kami akan meninjau dan menambahkannya jika memenuhi kriteria.
+            </div>
+          </details>
+
+          <details style="border: 1.5px solid var(--cream-dark); border-radius: var(--radius-sm); margin-bottom: 12px; overflow: hidden;">
+            <summary style="padding: 18px 20px; cursor: pointer; font-weight: 600; color: var(--brown-dark); list-style: none; display: flex; justify-content: space-between; align-items: center;">
+              Apakah website ini gratis digunakan?
+              <span>▼</span>
+            </summary>
+            <div style="padding: 0 20px 18px; color: var(--text-light); font-size: 0.9rem; line-height: 1.7;">
+              Ya, website MuseumJkt sepenuhnya gratis untuk diakses. Website ini dibuat sebagai proyek edukasi dalam rangka tugas mata kuliah Web Dasar.
+            </div>
+          </details>
+
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-brand">
+        <div class="brand-name">🏛️ MuseumJkt</div>
+        <p>Portal wisata edukasi museum di wilayah Jabodetabek. Dibuat untuk tugas mata kuliah Web Dasar.</p>
+      </div>
+      <div>
+        <div class="footer-title">Halaman</div>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="museum.html">Daftar Museum</a></li>
+          <li><a href="review.html">Review</a></li>
+          <li><a href="contact.html">Kontak</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-title">Museum</div>
+        <ul class="footer-links">
+          <li><a href="review.html?museum=museum1">Museum Nasional</a></li>
+          <li><a href="review.html?museum=museum2">Museum Bank Indonesia</a></li>
+          <li><a href="review.html?museum=museum3">Museum Sejarah Jakarta</a></li>
+          <li><a href="review.html?museum=museum4">Museum MACAN</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-title">Informasi</div>
+        <ul class="footer-links">
+          <li><a href="contact.html">Hubungi Kami</a></li>
+          <li><a href="#">Tentang Website</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container">
+      <div class="footer-bottom">
+        <span>© 2025 MuseumJkt · Tugas Web Dasar</span>
+        <span>Dibuat dengan ❤️ untuk edukasi</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
